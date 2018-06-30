@@ -4,6 +4,9 @@
 ## Command String
 
 Define a command string. These are commands that may be run by the user.
+Commands with a role of `interface` will be placed on the interfaces
+tab. Commands with a role of `vlan` will be place on the vlan tab.
+Commands with a role of `switch` will be placed on the switch tab.
 
 ### Special variables
 
@@ -23,10 +26,6 @@ variable will allow the user to select from all the aguments listed as
 if `TAB` had be sent on the command line.
 
 - **?** `show vlan {{ ? }}` >> `show vlan {{ ['brief', 'list', ...] }}`
-
-Commands with a role of `interface` will be placed on the interfaces
-tab. Commands with a role of `vlan` will be place on the vlan tab.
-Commands with a role of `switch` will be placed on the switch tab.
 
 ## Custom variables
 
