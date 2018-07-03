@@ -64,6 +64,6 @@ Command strings of type `option` should use a regex similar to the example below
 - command: `conf t; interface {{ interface }} {{ on-or-off }}`
   parameters:
   - name: on-or-off
-    type: input
+    type: option
     regex: ^(Enabled|Disabled)$
 ```
