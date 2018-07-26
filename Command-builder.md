@@ -19,7 +19,7 @@ The `interfaces` tab may use:
 
 The `vlans` tab may use:
 
-- **tag**: `show vlan {{tag}}` >> show vlan 300
+- **tag**: `show vlan {{tag}}` >> `show vlan 300`
 
 The special variable `?` can be used for any command string. This
 variable will allow the user to select from all the aguments listed as
