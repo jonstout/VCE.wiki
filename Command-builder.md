@@ -63,9 +63,10 @@ An option parameter will present the user with a drop down of selectable options
 Command parameters of type `option` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface {{ interface }} {{ on-or-off }}`
+- command: `conf t; interface {{ interface }} {{ switch }}`
   parameters:
-  - name: on-or-off
+  - name: switch
     type: option
+    default: enabled
     options: ['enabled', 'disabled']
 ```
