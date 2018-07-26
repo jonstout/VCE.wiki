@@ -36,7 +36,6 @@ you must provide.
 ```
 - name: This is the variable to use in a command string
   type: The input's type, input or option
-  regex: A string to validate the user's input
 ```
 
 ### input
