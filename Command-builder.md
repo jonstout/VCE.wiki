@@ -30,12 +30,8 @@ if `TAB` had be sent on the command line.
 ## Custom variables
 
 If a command requires an additional argument. A parameter may be defined.
-A parameter may be one of two types, input or option.
-
-### input
-
-An input parameter will take text from the user at run time and be inserted
-into the command. To define a parameter you must provide.
+A parameter may be one of two types, input or option. To define a parameter
+you must provide.
 
 ```
 - name: This is the variable to use in a command string
@@ -43,7 +39,11 @@ into the command. To define a parameter you must provide.
   regex: A string to validate the user's input
 ```
 
-An exmple command string might look like:
+### input
+
+An input parameter will take text from the user and be inserted into the command.
+
+Command parameters of type `input` should use a regex similar to the example below:
 
 ```
 - command: `conf t; interface {{ interface }}; tagged {{ users-fav-vlan-tag }}`
@@ -58,7 +58,7 @@ An exmple command string might look like:
 An option parameter will present the user with a drop down of selectable options
 (again at run time) and insert the selection into the command.
 
-Command strings of type `option` should use a regex similar to the example below:
+Command parameters of type `option` should use a regex similar to the example below:
 
 ```
 - command: `conf t; interface {{ interface }} {{ on-or-off }}`
