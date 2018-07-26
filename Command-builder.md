@@ -55,7 +55,7 @@ An exmple command string might look like:
 
 ## option
 
-An option parameter will present the user with a list of selectable options
+An option parameter will present the user with a drop down of selectable options
 (again at run time) and insert the selection into the command.
 
 Command strings of type `option` should use a regex similar to the example below:
@@ -65,5 +65,5 @@ Command strings of type `option` should use a regex similar to the example below
   parameters:
   - name: on-or-off
     type: option
-    regex: ^(Enabled|Disabled)$
+    options: ['enabled', 'disabled']
 ```
