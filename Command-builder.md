@@ -46,11 +46,13 @@ An input parameter will take text from the user and be inserted into the command
 Command parameters of type `input` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface {{ interface }}; tagged {{ users-fav-vlan-tag }}`
+- command: `conf t; interface {{ interface }}; tagged {{ tag }}`
   parameters:
-  - name: users-fav-vlan-tag
+  - name: tag
     type: input
     regex: ^(40[0-9][0-5]|[1-3][0-9][0-9][0-9]|[1-9][0-9][0-9]|[1-9][0-9]|[1-9])$
+    placeholder: 1-4095
+    error: Please input a valid VLAN
 ```
 
 ## option
